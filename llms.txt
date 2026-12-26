@@ -1,0 +1,41 @@
+# Sujeet Rimal
+
+> DevOps engineer from Kathmandu, Nepal. Has worked with AWS, Google Cloud, Kubernetes, Terraform and CI/CD since 2020. Open to DevOps and cloud projects.
+
+## What he does
+
+- CI/CD pipelines: automated testing, builds and deployments
+- Cloud infrastructure: AWS and Google Cloud, written in Terraform
+- Containers: Docker packaging, Kubernetes migration and operation
+- Monitoring and incidents: metrics, alerts, incident management for 24/7 support
+
+## When to contact him
+
+- Releases are stressful. Deploying means a checklist, a late evening and one person who knows how it works.
+- Nobody knows how the servers were set up. Everything was clicked together by hand, and rebuilding it would be guesswork.
+- You're moving to the cloud or Kubernetes. You want a plan that fits the size of your team, and someone to carry it out.
+- You hear about outages from customers. There's no monitoring, or so many alerts that everyone ignores them.
+
+## Experience
+
+- Since January 2022: Infrastructure Manager. Managing IT infrastructure and security. I’ve worked on an incident management system for 24/7 support, used Terraform for infrastructure as code, and added unit and integration tests to CI/CD pipelines.
+- November 2020 to December 2021: DevOps Engineer. Built CI/CD on AWS and ran microservices on Kubernetes in Google Cloud. Tuned a media server for audio and video calls, set up databases and automated backups and recovery.
+- March to June 2020: System and Network Intern. Set up Linux and Windows workstations and troubleshot LAN and WAN problems. This is where I got comfortable with Linux.
+
+## Tools
+
+- Cloud: AWS, Google Cloud, Azure, DigitalOcean
+- Containers: Docker, Kubernetes, Helm
+- Infrastructure as code: Terraform, Ansible
+- CI/CD: GitHub Actions, Jenkins, AWS CodeBuild, Google Cloud Build
+- Monitoring: Prometheus, Grafana
+- Servers and network: Linux, Nginx, Apache, Cloudflare
+- Databases: MongoDB, MySQL, SQL Server, ArangoDB
+- Scripting: Python, Bash
+
+## Links
+
+- [Website](https://www.sujeetrimal.com.np/): home page
+- [LinkedIn](https://www.linkedin.com/in/sujeetrimal/)
+- [GitHub](https://github.com/Sujeetrimal)
+- Email: contact@sujeetrimal.com.np
